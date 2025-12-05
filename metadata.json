@@ -1,0 +1,7 @@
+{
+  "name": "Khmer Voice Gen",
+  "description": "Generate natural-sounding Khmer speech with various personas using Gemini 2.5 Flash TTS.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
